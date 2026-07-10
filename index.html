@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GitHub Profile README Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+        <header>
+            <h1>GitHub Profile README Generator</h1>
+            <p>Create a clean GitHub profile README in seconds.</p>
+        </header>
+
+        <main class="layout">
+            <section class="form-section">
+                <h2>Your Details</h2>
+
+                <label>Name</label>
+                <input type="text" id="name" placeholder="Example: Amogh Singhal">
+
+                <label>Role / Title</label>
+                <input type="text" id="role" placeholder="Example: Computer Science Student">
+
+                <label>About You</label>
+                <textarea id="about" placeholder="Write a short intro about yourself"></textarea>
+
+                <label>Skills</label>
+                <input type="text" id="skills" placeholder="Example: Python, Flask, JavaScript, PostgreSQL">
+
+                <label>Currently Learning</label>
+                <input type="text" id="learning" placeholder="Example: FastAPI, Docker, AI Agents">
+
+                <label>GitHub Username</label>
+                <input type="text" id="github" placeholder="Example: Amogh017">
+
+                <label>LinkedIn URL</label>
+                <input type="url" id="linkedin" placeholder="https://linkedin.com/in/...">
+
+                <label>Portfolio URL</label>
+                <input type="url" id="portfolio" placeholder="https://yourwebsite.com">
+
+                <button onclick="generateReadme()">Generate README</button>
+                <button class="secondary" onclick="copyReadme()">Copy Markdown</button>
+                <button class="danger" onclick="clearForm()">Clear</button>
+            </section>
+
+            <section class="preview-section">
+                <h2>Generated Markdown</h2>
+                <textarea id="output" readonly></textarea>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
